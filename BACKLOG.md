@@ -1,6 +1,6 @@
 # Backlog
 
-<!-- gzlite:records:v1 backlog sha256=33b4d783a42180bbb3ea65ff35b056a3a9f641d18bda5facf1ec0ea6e138b6b7 -->
+<!-- gzlite:records:v1 backlog sha256=fb5f20f3590363775039da19f0cd90c5ef5919c1f121ab68342cc70874b392be -->
 - O-AUTHOR — Guide one agentic Python change from brief to revision
   - Title: Guide one agentic Python change from brief to revision
   - Objective: Make the developer’s intended behavior and chosen practices govern a bounded coding session\.
@@ -15,12 +15,12 @@
   - Origins: locator: README\.md, revision: sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515, availability: available
 - O-ENCYCLOPEDIA — Establish source\-backed Python guidance
   - Title: Establish source\-backed Python guidance
-  - Objective: Read the book section by section and build the first small set of human\-reviewed entries\.
+  - Objective: Read Banas section by section and use the results to validate and revise the scope of the Python encyclopedia and workflows\.
   - Kind: outcome
-  - In scope: Trace principles, instructions, exceptions, illustrations, exercises, and companion guidance\.; Start with narrative and Cleaning, then connect simplicity, failure, and durability to the same examples\.
+  - In scope: Start with each section’s principles, concrete instructions, exceptions, illustrations, exercises, and companion guidance\.; Use contrasting cases to validate the map of the whole book, then revisit sections the map fails to account for\.; Consult external sources to refine particular Python practices after grounding them in the book\.
   - Out of scope: Automating judgments of taste
-  - Criteria: id: C\-TRACE, statement: Review original Python examples and source traces for the initial entries\.
-  - Coverage: requirement: R\-PRACTICE, criterion_id: C\-TRACE, contribution: Review original Python examples and source traces for the initial entries\.
+  - Criteria: id: C\-TRACE, statement: Trace the initial scope and entries to section readings and contrasting Python examples, with limits visible for human review\.
+  - Coverage: requirement: R\-PRACTICE, criterion_id: C\-TRACE, contribution: Trace the initial scope and entries to section readings and contrasting Python examples, with limits visible for human review\.
   - Priority: high
   - State: backlog
   - Origins: locator: README\.md, revision: sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515, availability: available

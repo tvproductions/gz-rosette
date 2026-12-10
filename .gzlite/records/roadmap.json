@@ -7,7 +7,7 @@
       "id": "M-01-ENCYCLOPEDIA",
       "type": "milestone",
       "title": "Establish the encyclopedia",
-      "capability": "A human-reviewed Python guidance set grounded in Banas.",
+      "capability": "A Python guidance set whose scope is validated by section readings and contrasting cases from Banas.",
       "outcomes": [
         {
           "namespace": "gz-rosette",

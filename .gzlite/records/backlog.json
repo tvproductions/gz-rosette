@@ -8,10 +8,11 @@
       "type": "work-item",
       "kind": "outcome",
       "title": "Establish source-backed Python guidance",
-      "objective": "Read the book section by section and build the first small set of human-reviewed entries.",
+      "objective": "Read Banas section by section and use the results to validate and revise the scope of the Python encyclopedia and workflows.",
       "in_scope": [
-        "Trace principles, instructions, exceptions, illustrations, exercises, and companion guidance.",
-        "Start with narrative and Cleaning, then connect simplicity, failure, and durability to the same examples."
+        "Start with each section’s principles, concrete instructions, exceptions, illustrations, exercises, and companion guidance.",
+        "Use contrasting cases to validate the map of the whole book, then revisit sections the map fails to account for.",
+        "Consult external sources to refine particular Python practices after grounding them in the book."
       ],
       "out_of_scope": [
         "Automating judgments of taste"
@@ -19,7 +20,7 @@
       "criteria": [
         {
           "id": "C-TRACE",
-          "statement": "Review original Python examples and source traces for the initial entries."
+          "statement": "Trace the initial scope and entries to section readings and contrasting Python examples, with limits visible for human review."
         }
       ],
       "coverage": [
@@ -29,7 +30,7 @@
             "id": "R-PRACTICE"
           },
           "criterion_id": "C-TRACE",
-          "contribution": "Review original Python examples and source traces for the initial entries.",
+          "contribution": "Trace the initial scope and entries to section readings and contrasting Python examples, with limits visible for human review.",
           "integration_owner": null
         }
       ],

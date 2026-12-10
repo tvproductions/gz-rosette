@@ -1,9 +1,13 @@
 # Roadmap
 
-<!-- gzlite:records:v1 roadmap sha256=7d5211037bb256fcf4038831a432b02164e5624b613da02e42947d6838f6b6ca -->
+Establish scope through [section-by-section reading and top-down validation](docs/design/book-scope.md).
+Use the book’s detailed cases to test and revise the broader map. Consult external
+sources when they clarify a specific Python practice or help translate an example.
+
+<!-- gzlite:records:v1 roadmap sha256=27c07bff56a662e2eef9d2923fc5d43163de49bafe6c5f7b94687abf4d80fb98 -->
 - M-01-ENCYCLOPEDIA — Establish the encyclopedia
   - Title: Establish the encyclopedia
-  - Capability: A human\-reviewed Python guidance set grounded in Banas\.
+  - Capability: A Python guidance set whose scope is validated by section readings and contrasting cases from Banas\.
   - Outcomes: O\-ENCYCLOPEDIA
   - Forecast: V\-INITIAL
 - M-02-AUTHOR — Prove guided authoring
