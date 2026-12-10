@@ -1,0 +1,24 @@
+site_name: Rosette
+site_description: A guide to human-directed Python code quality
+repo_url: https://github.com/tvproductions/gz-rosette
+edit_uri: edit/main/docs/adopters/
+docs_dir: docs/adopters
+site_dir: dist/docs
+use_directory_urls: false
+strict: true
+
+theme:
+  name: readthedocs
+
+markdown_extensions:
+  - toc:
+      permalink: true
+
+nav:
+  - Start here: index.md
+  - How Rosette would guide a change: design.md
+  - How we derive guidance: method.md
+  - Give a change a clear story: narrative.md
+  - Decide what to simplify: simplicity.md
+  - Make the data contract visible: data-modeling.md
+  - Choose syntax that shows the rule: expressiveness.md
