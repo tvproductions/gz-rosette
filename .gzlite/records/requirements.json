@@ -1,0 +1,80 @@
+{
+  "format": "gzlite-records/v1",
+  "artifact": "requirements",
+  "namespace": "gz-rosette",
+  "records": [
+    {
+      "id": "R-PRACTICE",
+      "type": "requirement",
+      "title": "Human-edited code-quality guidance",
+      "statement": "Derive guidance from close reading of Sandrine Banas’s The Art of Code and the companion material.",
+      "authority": {
+        "locator": "README.md",
+        "revision": "sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515",
+        "record_id": null,
+        "availability": "available"
+      },
+      "approvals": [],
+      "constraints": [
+        "Human maintainers select taste sets and approve changes to them.",
+        "Keep each source’s scope, tradeoffs, and limits visible."
+      ],
+      "criteria": [
+        {
+          "id": "C-TRACE",
+          "statement": "Each adopted entry cites its source and provides a rationale, scope, example, and case for restraint."
+        }
+      ]
+    },
+    {
+      "id": "R-WORKFLOWS",
+      "type": "requirement",
+      "title": "Developer ownership across authoring and review",
+      "statement": "Help developers direct an agentic coding session and coach humans who review changes themselves.",
+      "authority": {
+        "locator": "README.md",
+        "revision": "sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515",
+        "record_id": null,
+        "availability": "available"
+      },
+      "approvals": [],
+      "constraints": [
+        "Agent-guided authoring is the primary workflow.",
+        "Keep decisions that require judgment with the human."
+      ],
+      "criteria": [
+        {
+          "id": "C-AUTHOR",
+          "statement": "Carry a developer’s chosen guidance from the first draft through revision and show evidence against it."
+        },
+        {
+          "id": "C-REVIEW",
+          "statement": "Give a human reviewer questions, code locations, and evidence they can independently inspect."
+        }
+      ]
+    },
+    {
+      "id": "R-PYTHON",
+      "type": "requirement",
+      "title": "Python first",
+      "statement": "Demonstrate both workflows in Python before adding Go support.",
+      "authority": {
+        "locator": "README.md",
+        "revision": "sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515",
+        "record_id": null,
+        "availability": "available"
+      },
+      "approvals": [],
+      "constraints": [
+        "Prefer Astral and Pydantic practices where they fit.",
+        "Use gz-mindload for Python cognitive complexity evidence when applicable."
+      ],
+      "criteria": [
+        {
+          "id": "C-PYTHON",
+          "statement": "Demonstrate both workflows on a bounded Python change before selecting any Go work."
+        }
+      ]
+    }
+  ]
+}

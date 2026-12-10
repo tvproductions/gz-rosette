@@ -1,0 +1,66 @@
+{
+  "format": "gzlite-records/v1",
+  "artifact": "releases",
+  "namespace": "gz-rosette",
+  "records": [
+    {
+      "id": "V-INITIAL",
+      "type": "release",
+      "version": "0.1.0",
+      "baseline": null,
+      "state": "selected",
+      "impact": "minor",
+      "rationale": "Initial unpublished Python library scope. The authoring and review workflows are evaluated together.",
+      "members": [
+        {
+          "namespace": "gz-rosette",
+          "id": "O-ENCYCLOPEDIA"
+        },
+        {
+          "namespace": "gz-rosette",
+          "id": "O-AUTHOR"
+        },
+        {
+          "namespace": "gz-rosette",
+          "id": "O-REVIEW"
+        },
+        {
+          "namespace": "gz-rosette",
+          "id": "O-VALIDATE"
+        }
+      ],
+      "gates": [
+        {
+          "id": "G-PACKAGE",
+          "statement": "Verify routine checks and both workflows through an installed Python artifact.",
+          "verdict": "UNKNOWN",
+          "inputs": [
+            {
+              "locator": "pyproject.toml",
+              "revision": "sha256:7766a9b78525730f3c68248183151c8e8c17826b859fb7fc5f55b9a45c42b768",
+              "record_id": null,
+              "availability": "available"
+            }
+          ],
+          "evaluation": null
+        },
+        {
+          "id": "G-HUMAN",
+          "statement": "Review source fidelity and the authoring and review exercises with a human.",
+          "verdict": "UNKNOWN",
+          "inputs": [
+            {
+              "locator": "REQUIREMENTS.md",
+              "revision": "sha256:9a1c663c76df91632d8a63efb2d3588c8828d7e27b728ae1486bfc71a1158f2d",
+              "record_id": null,
+              "availability": "available"
+            }
+          ],
+          "evaluation": null
+        }
+      ],
+      "publication": null,
+      "history": null
+    }
+  ]
+}

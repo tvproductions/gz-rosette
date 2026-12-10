@@ -1,0 +1,6 @@
+{
+  "format": "gzlite-records/v1",
+  "artifact": "changelog",
+  "namespace": "gz-rosette",
+  "records": []
+}

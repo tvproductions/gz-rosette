@@ -1,0 +1,51 @@
+# Backlog
+
+<!-- gzlite:records:v1 backlog sha256=33b4d783a42180bbb3ea65ff35b056a3a9f641d18bda5facf1ec0ea6e138b6b7 -->
+- O-AUTHOR — Guide one agentic Python change from brief to revision
+  - Title: Guide one agentic Python change from brief to revision
+  - Objective: Make the developer’s intended behavior and chosen practices govern a bounded coding session\.
+  - Kind: outcome
+  - In scope: Prepare direction before coding and check successive drafts against it\.; Use an exercise with a plausible local pattern that contradicts the adopted guidance\.
+  - Out of scope: Hosting or choosing a coding agent
+  - Criteria: id: C\-AUTHOR, statement: Show a developer identifying drift and directing a correction grounded in the same brief\.
+  - Coverage: requirement: R\-WORKFLOWS, criterion_id: C\-AUTHOR, contribution: Show a developer identifying drift and directing a correction grounded in the same brief\.
+  - Depends on: O\-ENCYCLOPEDIA
+  - Priority: high
+  - State: backlog
+  - Origins: locator: README\.md, revision: sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515, availability: available
+- O-ENCYCLOPEDIA — Establish source\-backed Python guidance
+  - Title: Establish source\-backed Python guidance
+  - Objective: Read the book section by section and build the first small set of human\-reviewed entries\.
+  - Kind: outcome
+  - In scope: Trace principles, instructions, exceptions, illustrations, exercises, and companion guidance\.; Start with narrative and Cleaning, then connect simplicity, failure, and durability to the same examples\.
+  - Out of scope: Automating judgments of taste
+  - Criteria: id: C\-TRACE, statement: Review original Python examples and source traces for the initial entries\.
+  - Coverage: requirement: R\-PRACTICE, criterion_id: C\-TRACE, contribution: Review original Python examples and source traces for the initial entries\.
+  - Priority: high
+  - State: backlog
+  - Origins: locator: README\.md, revision: sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515, availability: available
+- O-REVIEW — Coach an independent Python review
+  - Title: Coach an independent Python review
+  - Objective: Help a reviewer read and question a change with the same adopted guidance\.
+  - Kind: outcome
+  - In scope: Supply source locations, review questions, and evidence a human can check\.; Allow review with or without an authoring brief\.
+  - Out of scope: Automated review approval
+  - Criteria: id: C\-REVIEW, statement: Show a reviewer distinguishing two plausible drafts using the code and tests\.
+  - Coverage: requirement: R\-WORKFLOWS, criterion_id: C\-REVIEW, contribution: Show a reviewer distinguishing two plausible drafts using the code and tests\.
+  - Depends on: O\-AUTHOR
+  - Priority: high
+  - State: backlog
+  - Origins: locator: README\.md, revision: sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515, availability: available
+- O-VALIDATE — Validate the two Python workflows together
+  - Title: Validate the two Python workflows together
+  - Objective: Exercise authoring and review with shared examples and independent checks\.
+  - Kind: outcome
+  - In scope: Use original comparable drafts, human review, and applicable gz\-mindload observations\.; Verify the installable library and the boundaries of the guidance\.
+  - Out of scope: Go and C/C\+\+ analyzers
+  - Criteria: id: C\-PYTHON, statement: Verify both Python entry points in an installed artifact and record human evaluation of the examples\.
+  - Coverage: requirement: R\-PYTHON, criterion_id: C\-PYTHON, contribution: Verify both Python entry points in an installed artifact and record human evaluation of the examples\.
+  - Depends on: O\-REVIEW
+  - Priority: high
+  - State: backlog
+  - Origins: locator: README\.md, revision: sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515, availability: available
+<!-- /gzlite:records:v1 backlog -->

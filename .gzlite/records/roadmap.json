@@ -1,0 +1,81 @@
+{
+  "format": "gzlite-records/v1",
+  "artifact": "roadmap",
+  "namespace": "gz-rosette",
+  "records": [
+    {
+      "id": "M-01-ENCYCLOPEDIA",
+      "type": "milestone",
+      "title": "Establish the encyclopedia",
+      "capability": "A human-reviewed Python guidance set grounded in Banas.",
+      "outcomes": [
+        {
+          "namespace": "gz-rosette",
+          "id": "O-ENCYCLOPEDIA"
+        }
+      ],
+      "forecast": {
+        "namespace": "gz-rosette",
+        "id": "V-INITIAL"
+      },
+      "deferrals": []
+    },
+    {
+      "id": "M-02-AUTHOR",
+      "type": "milestone",
+      "title": "Prove guided authoring",
+      "capability": "One Python change guided before creation and across drafts.",
+      "outcomes": [
+        {
+          "namespace": "gz-rosette",
+          "id": "O-AUTHOR"
+        }
+      ],
+      "forecast": {
+        "namespace": "gz-rosette",
+        "id": "V-INITIAL"
+      },
+      "deferrals": []
+    },
+    {
+      "id": "M-03-REVIEW",
+      "type": "milestone",
+      "title": "Prove human review coaching",
+      "capability": "An independent reviewer can use the same guidance to inspect a Python change.",
+      "outcomes": [
+        {
+          "namespace": "gz-rosette",
+          "id": "O-REVIEW"
+        }
+      ],
+      "forecast": {
+        "namespace": "gz-rosette",
+        "id": "V-INITIAL"
+      },
+      "deferrals": []
+    },
+    {
+      "id": "M-04-PYTHON",
+      "type": "milestone",
+      "title": "Validate the Python library",
+      "capability": "Both workflows work through an installed Python library.",
+      "outcomes": [
+        {
+          "namespace": "gz-rosette",
+          "id": "O-VALIDATE"
+        }
+      ],
+      "forecast": {
+        "namespace": "gz-rosette",
+        "id": "V-INITIAL"
+      },
+      "deferrals": [
+        {
+          "scope": "Go analysis",
+          "reason": "Python comes first.",
+          "revisit": "After both Python workflows have been validated."
+        }
+      ]
+    }
+  ]
+}

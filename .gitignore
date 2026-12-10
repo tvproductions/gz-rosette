@@ -1,0 +1,12 @@
+/.DS_Store
+/.venv/
+/dist/
+/build/
+/.ruff_cache/
+/.ty_cache/
+__pycache__/
+*.py[cod]
+/.coverage
+
+# Local licensed design reference.
+/The_Art_of_Code.pdf

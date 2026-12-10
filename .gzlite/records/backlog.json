@@ -1,0 +1,206 @@
+{
+  "format": "gzlite-records/v1",
+  "artifact": "backlog",
+  "namespace": "gz-rosette",
+  "records": [
+    {
+      "id": "O-ENCYCLOPEDIA",
+      "type": "work-item",
+      "kind": "outcome",
+      "title": "Establish source-backed Python guidance",
+      "objective": "Read the book section by section and build the first small set of human-reviewed entries.",
+      "in_scope": [
+        "Trace principles, instructions, exceptions, illustrations, exercises, and companion guidance.",
+        "Start with narrative and Cleaning, then connect simplicity, failure, and durability to the same examples."
+      ],
+      "out_of_scope": [
+        "Automating judgments of taste"
+      ],
+      "criteria": [
+        {
+          "id": "C-TRACE",
+          "statement": "Review original Python examples and source traces for the initial entries."
+        }
+      ],
+      "coverage": [
+        {
+          "requirement": {
+            "namespace": "gz-rosette",
+            "id": "R-PRACTICE"
+          },
+          "criterion_id": "C-TRACE",
+          "contribution": "Review original Python examples and source traces for the initial entries.",
+          "integration_owner": null
+        }
+      ],
+      "parent": null,
+      "depends_on": [],
+      "priority": "high",
+      "state": "backlog",
+      "lifecycle_evidence": [],
+      "block": null,
+      "closure_reason": null,
+      "origins": [
+        {
+          "locator": "README.md",
+          "revision": "sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515",
+          "record_id": null,
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "id": "O-AUTHOR",
+      "type": "work-item",
+      "kind": "outcome",
+      "title": "Guide one agentic Python change from brief to revision",
+      "objective": "Make the developer’s intended behavior and chosen practices govern a bounded coding session.",
+      "in_scope": [
+        "Prepare direction before coding and check successive drafts against it.",
+        "Use an exercise with a plausible local pattern that contradicts the adopted guidance."
+      ],
+      "out_of_scope": [
+        "Hosting or choosing a coding agent"
+      ],
+      "criteria": [
+        {
+          "id": "C-AUTHOR",
+          "statement": "Show a developer identifying drift and directing a correction grounded in the same brief."
+        }
+      ],
+      "coverage": [
+        {
+          "requirement": {
+            "namespace": "gz-rosette",
+            "id": "R-WORKFLOWS"
+          },
+          "criterion_id": "C-AUTHOR",
+          "contribution": "Show a developer identifying drift and directing a correction grounded in the same brief.",
+          "integration_owner": null
+        }
+      ],
+      "parent": null,
+      "depends_on": [
+        {
+          "namespace": "gz-rosette",
+          "id": "O-ENCYCLOPEDIA"
+        }
+      ],
+      "priority": "high",
+      "state": "backlog",
+      "lifecycle_evidence": [],
+      "block": null,
+      "closure_reason": null,
+      "origins": [
+        {
+          "locator": "README.md",
+          "revision": "sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515",
+          "record_id": null,
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "id": "O-REVIEW",
+      "type": "work-item",
+      "kind": "outcome",
+      "title": "Coach an independent Python review",
+      "objective": "Help a reviewer read and question a change with the same adopted guidance.",
+      "in_scope": [
+        "Supply source locations, review questions, and evidence a human can check.",
+        "Allow review with or without an authoring brief."
+      ],
+      "out_of_scope": [
+        "Automated review approval"
+      ],
+      "criteria": [
+        {
+          "id": "C-REVIEW",
+          "statement": "Show a reviewer distinguishing two plausible drafts using the code and tests."
+        }
+      ],
+      "coverage": [
+        {
+          "requirement": {
+            "namespace": "gz-rosette",
+            "id": "R-WORKFLOWS"
+          },
+          "criterion_id": "C-REVIEW",
+          "contribution": "Show a reviewer distinguishing two plausible drafts using the code and tests.",
+          "integration_owner": null
+        }
+      ],
+      "parent": null,
+      "depends_on": [
+        {
+          "namespace": "gz-rosette",
+          "id": "O-AUTHOR"
+        }
+      ],
+      "priority": "high",
+      "state": "backlog",
+      "lifecycle_evidence": [],
+      "block": null,
+      "closure_reason": null,
+      "origins": [
+        {
+          "locator": "README.md",
+          "revision": "sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515",
+          "record_id": null,
+          "availability": "available"
+        }
+      ]
+    },
+    {
+      "id": "O-VALIDATE",
+      "type": "work-item",
+      "kind": "outcome",
+      "title": "Validate the two Python workflows together",
+      "objective": "Exercise authoring and review with shared examples and independent checks.",
+      "in_scope": [
+        "Use original comparable drafts, human review, and applicable gz-mindload observations.",
+        "Verify the installable library and the boundaries of the guidance."
+      ],
+      "out_of_scope": [
+        "Go and C/C++ analyzers"
+      ],
+      "criteria": [
+        {
+          "id": "C-PYTHON",
+          "statement": "Verify both Python entry points in an installed artifact and record human evaluation of the examples."
+        }
+      ],
+      "coverage": [
+        {
+          "requirement": {
+            "namespace": "gz-rosette",
+            "id": "R-PYTHON"
+          },
+          "criterion_id": "C-PYTHON",
+          "contribution": "Verify both Python entry points in an installed artifact and record human evaluation of the examples.",
+          "integration_owner": null
+        }
+      ],
+      "parent": null,
+      "depends_on": [
+        {
+          "namespace": "gz-rosette",
+          "id": "O-REVIEW"
+        }
+      ],
+      "priority": "high",
+      "state": "backlog",
+      "lifecycle_evidence": [],
+      "block": null,
+      "closure_reason": null,
+      "origins": [
+        {
+          "locator": "README.md",
+          "revision": "sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515",
+          "record_id": null,
+          "availability": "available"
+        }
+      ]
+    }
+  ]
+}
