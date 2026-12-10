@@ -1,5 +1,9 @@
 # Rosette design handoff — December 10, 2026
 
+This file preserves the December 10 checkpoint for reference. Use the
+[current design review in WORK.md](../../WORK.md#current-design-review) to
+resume Rosette’s work.
+
 ## Resume here
 
 Resume `O-ENCYCLOPEDIA` in the [backlog](../../BACKLOG.md). The
