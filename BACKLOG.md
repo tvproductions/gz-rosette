@@ -1,6 +1,6 @@
 # Backlog
 
-<!-- gzlite:records:v1 backlog sha256=fb5f20f3590363775039da19f0cd90c5ef5919c1f121ab68342cc70874b392be -->
+<!-- gzlite:records:v1 backlog sha256=e73e5db32d43f5211918eb1d0c7454d1970e860952cd56177cea00621b6f6f39 -->
 - O-AUTHOR — Guide one agentic Python change from brief to revision
   - Title: Guide one agentic Python change from brief to revision
   - Objective: Make the developer’s intended behavior and chosen practices govern a bounded coding session\.
@@ -12,7 +12,7 @@
   - Depends on: O\-ENCYCLOPEDIA
   - Priority: high
   - State: backlog
-  - Origins: locator: README\.md, revision: sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515, availability: available
+  - Origins: locator: README\.md, revision: sha256:c07eb89dbf6524957609b067ff76cfda9d76a5da7be4cb0417e016a83decd220, availability: available
 - O-ENCYCLOPEDIA — Establish source\-backed Python guidance
   - Title: Establish source\-backed Python guidance
   - Objective: Read Banas section by section and use the results to validate and revise the scope of the Python encyclopedia and workflows\.
@@ -23,7 +23,7 @@
   - Coverage: requirement: R\-PRACTICE, criterion_id: C\-TRACE, contribution: Trace the initial scope and entries to section readings and contrasting Python examples, with limits visible for human review\.
   - Priority: high
   - State: backlog
-  - Origins: locator: README\.md, revision: sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515, availability: available
+  - Origins: locator: README\.md, revision: sha256:c07eb89dbf6524957609b067ff76cfda9d76a5da7be4cb0417e016a83decd220, availability: available
 - O-REVIEW — Coach an independent Python review
   - Title: Coach an independent Python review
   - Objective: Help a reviewer read and question a change with the same adopted guidance\.
@@ -35,7 +35,7 @@
   - Depends on: O\-AUTHOR
   - Priority: high
   - State: backlog
-  - Origins: locator: README\.md, revision: sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515, availability: available
+  - Origins: locator: README\.md, revision: sha256:c07eb89dbf6524957609b067ff76cfda9d76a5da7be4cb0417e016a83decd220, availability: available
 - O-VALIDATE — Validate the two Python workflows together
   - Title: Validate the two Python workflows together
   - Objective: Exercise authoring and review with shared examples and independent checks\.
@@ -47,5 +47,5 @@
   - Depends on: O\-REVIEW
   - Priority: high
   - State: backlog
-  - Origins: locator: README\.md, revision: sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515, availability: available
+  - Origins: locator: README\.md, revision: sha256:c07eb89dbf6524957609b067ff76cfda9d76a5da7be4cb0417e016a83decd220, availability: available
 <!-- /gzlite:records:v1 backlog -->

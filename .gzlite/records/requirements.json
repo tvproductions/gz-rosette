@@ -10,7 +10,7 @@
       "statement": "Derive guidance from close reading of Sandrine Banas’s The Art of Code and the companion material.",
       "authority": {
         "locator": "README.md",
-        "revision": "sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515",
+        "revision": "sha256:c07eb89dbf6524957609b067ff76cfda9d76a5da7be4cb0417e016a83decd220",
         "record_id": null,
         "availability": "available"
       },
@@ -33,7 +33,7 @@
       "statement": "Help developers direct an agentic coding session and coach humans who review changes themselves.",
       "authority": {
         "locator": "README.md",
-        "revision": "sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515",
+        "revision": "sha256:c07eb89dbf6524957609b067ff76cfda9d76a5da7be4cb0417e016a83decd220",
         "record_id": null,
         "availability": "available"
       },
@@ -60,7 +60,7 @@
       "statement": "Demonstrate both workflows in Python before adding Go support.",
       "authority": {
         "locator": "README.md",
-        "revision": "sha256:ef390bf04c56bcc6e2cba7f57af251841e3657aee94ad5baa3681fa459e6b515",
+        "revision": "sha256:c07eb89dbf6524957609b067ff76cfda9d76a5da7be4cb0417e016a83decd220",
         "record_id": null,
         "availability": "available"
       },

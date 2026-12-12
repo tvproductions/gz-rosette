@@ -11,6 +11,8 @@ tradeoffs. For Python, we favor Astral and Pydantic practices where they fit and
 use `gz-mindload` for cognitive complexity evidence. Go follows the Python work.
 
 See the [roadmap](ROADMAP.md) and [requirements](REQUIREMENTS.md).
+See also the [further reading list](docs/design/further-reading.md) for books
+we may consult as Rosette grows.
 
 ## Local verification
 
